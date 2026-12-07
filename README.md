@@ -1,7 +1,7 @@
 # cloud-lab-klymiuk
 # Аналіз релізів програмного продукту (Варіант 12)
 
-[![Open In Colab](https://colab.research.google.com/drive/1LqldYpTg4pe5fxl2GTURgAm79oP1NrfJ?usp=sharing)](https://colab.research.google.com/drive/1LqldYpTg4pe5fxl2GTURgAm79oP1NrfJ?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/drive/1LqldYpTg4pe5fxl2GTURgAm79oP1NrfJ?usp=sharing)](https://colab.research.google.com/github/ghptzz/cloud-lab-klymiuk/blob/main/notebooks/lab_analysis.ipynb))
 
 ## Опис проєкту
 Навчальний проєкт із лабораторної роботи №11. Виконано аналіз динаміки виявлених дефектів та часу простою для 30 релізів програмного продукту за допомогою Python (`pandas`, `matplotlib`) у хмарному середовищі Google Colab.
